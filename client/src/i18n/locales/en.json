@@ -1,0 +1,19 @@
+{
+    "nav": {
+        "home": "Home",
+        "about": "About",
+        "contact": "Contact"
+    },
+    "home": {
+        "title": "Welcome Home",
+        "welcome": "## XILAO CO.,LTD\n\n**Quick Response** : Don't let technical issues slow down your work pace.\n\n**Professional and reliable**: An experienced technical team ensures the quality of every service. \n\n**Customer First** : Understand your needs, tailor solutions, and make IT support simple and worry-free."
+    },
+    "about": {
+        "title": "About Us",
+        "info": "We are dedicated to providing professional IT service management and support for enterprises and individuals, helping you easily solve various computer software and hardware problems, making technology a driving force for your business development rather than an obstacle. Our services include but are not limited to: \n\n**Computer and Equipment Maintenance** : Whether it's desktops, laptops, servers or printers, we can provide prompt maintenance and repair services. \n\n**Software Installation and Optimization** : System upgrade, software installation, performance optimization, ensuring your device always operates efficiently. \n\n**Troubleshooting and Technical Support** : In the event of computer malfunctions, network issues or software anomalies, our professional team will respond promptly and provide remote or on-site solutions. \n\n**Network and Security Management** : Ensure your network is smooth, secure and reliable, including firewall configuration, virus protection and data backup. \n\n**IT Consulting and Strategic Planning** : Based on your business needs, we provide professional advice to optimize the IT architecture and enhance work efficiency."
+    },
+    "contact": {
+        "title": "Contact Us",
+        "reach_out": "You can contact us in the following ways: \n\n- **Telephone** : +44 7442140101\n- **email** : cettrail@pm.me **or** tandahazuki275@gmail.com\n- **address** Unit #33608, 61 Bridge Street, Kington, England, United Kingdom, HR5 3DJ"
+    }
+}
